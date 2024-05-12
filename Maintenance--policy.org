@@ -1,0 +1,30 @@
+* Complexity Management
+This process is sketched to attempt to avoid a mismash of branches and merges.
+
+** Production 
+When I want to use emacs for serious work I start with a clone of the production branch.
+At some point I may wish to make some changes so I do.
+
+** Releasing
+If a feature created in a users production branch is to be integrated into the central production branch it needs to be merged into the testing branch.
+
+** Testing
+When all testing is passed on all computers and users the testing branch can be released to the central production branch.
+
+** NEED to add a new user or computer
+Adding a new computer or user should be confined to startup scripts.
+A new user or computer is likely a priority and the new user or computer may need to use testing until integrated.
+
+When a new user or system is added the production branch is cloned to that system.
+The ~/.emacs-profiles.el is updated or created.
+emacs.d/scripts/computer-user-branch scripts are created.
+This is all done until the system is running correctly.
+
+The changes are merged into the testing branch. And the release process is started again.
+
+All other feature developments are separate until the new system integration can pass testing.
+This means the other features will need to merge the changes from production or testing and retest themselves.
+
+
+
+

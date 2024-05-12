@@ -1,0 +1,15 @@
+Because I try to use a centrally maintained emacs.d for the few computers I need a policy to control how I merge the changes.
+
+* Branch organization
+
+** production branch
+The **production** branch has been tested on my various computers and is acceptable. This is the branch I use for any serious work.
+
+** testing branch
+The **testing** branch is an integration of the various development work efforts and the various computers I am using.
+
+** devel branch
+The **devel** branch is on single computers and is largely a modification of the *production* branch.
+The **devel** should be local to single emacs.d, at this point I have pushed *devel* to github but that was before I wrote this policy.
+
+
